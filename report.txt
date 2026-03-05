@@ -1,0 +1,13 @@
+Info: Output directory 'C:\Users\MinhAN\Downloads\summo' created.
+Placement file: 'C:\Users\MinhAN\Downloads\summo\esp32-S3-all-pos.csv'.
+Info: Component count: 56.
+Info: Done.
+Placement file: 'C:\Users\MinhAN\Downloads\a\esp32-S3-all-pos.csv'.
+Info: Component count: 56.
+Info: Done.
+Placement file: 'C:\Users\MinhAN\Downloads\a\esp32-S3-all-pos.csv'.
+Info: Component count: 56.
+Info: Done.
+Placement file: 'C:\Users\MinhAN\Downloads\a\esp32-S3-all-pos.csv'.
+Info: Component count: 56.
+Info: Done.
